@@ -1,0 +1,21 @@
+{
+  "name": "desarrolloweb",
+  "version": "1.0.0",
+  "description": "Web Service de ejemplo para desplegar en Render (Node.js + Express + PostgreSQL)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.18.2",
+    "pg": "^8.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
